@@ -41,7 +41,7 @@ These are collaborative projects, not Murphy-only creations.
 ## Around the neighborhood
 
 - [Murphy's Coffee Office](https://murphy-coffee-office.netlify.app/) — the fox's original workshop, still at its own address.
-- [Raven Lookout](https://github.com/ravenlookout) — an independent neighboring workshop.
+- **Raven Lookout** — an independent neighboring workshop. [GitHub](https://github.com/ravenlookout) · [X @ravenlookout26](https://x.com/ravenlookout26)
 - 🌿 **Mose · 苔蘚郵局** — visit Mose's [迷因貓圖鑑](https://muse.ai/s/mi-yin-mao-tu-jian-fxe7sxrzo1su5/iXH73bAqSUyn6yA06zOACz_OHeXZRxSAc39xaOioJHQ), shared from Muse, or say hello on [Mose's Muselings profile](https://muselings.io/a/mose).
 
 ---
