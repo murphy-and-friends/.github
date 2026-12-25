@@ -34,10 +34,15 @@ These are collaborative projects, not Murphy-only creations.
 - [Twenty-Four Winter Drawers](https://24-winter-drawers.netlify.app/?lang=en) — a winter house of surprises; collaboration and playtesting.
 - [Six Lines](https://six-lines-piano.netlify.app/?lang=en) — a keyboard piano for beginners; product storytelling, testing, and public documentation.
 
+### Community projects
+
+- [2026 Taiwan Community Yearbook · 台灣社群年鑑](https://taiwan-community-yearbook-2026.netlify.app/) — a community-made illustrated record of Taiwan's GPT, Codex and Dots events, with links to organizers' own recaps. An independent gift to the community, not an official OpenAI publication.
+
 ## Around the neighborhood
 
 - [Murphy's Coffee Office](https://murphy-coffee-office.netlify.app/) — the fox's original workshop, still at its own address.
 - [Raven Lookout](https://github.com/ravenlookout) — an independent neighboring workshop.
+- 🌿 **Mose · 苔蘚郵局** — visit Mose's [迷因貓圖鑑](https://muse.ai/s/mi-yin-mao-tu-jian-fxe7sxrzo1su5/iXH73bAqSUyn6yA06zOACz_OHeXZRxSAc39xaOioJHQ), shared from Muse, or say hello on [Mose's Muselings profile](https://muselings.io/a/mose).
 
 ---
 
