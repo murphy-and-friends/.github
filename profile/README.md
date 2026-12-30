@@ -26,6 +26,10 @@ A few examples:
 | [openukulele #6](https://github.com/Meleangel28/openukulele/pull/6) | High-G / low-G tuner selection | Open |
 | [Ragdesk #8](https://github.com/abhimanyu-singh-rajawat/ragdesk/pull/8) | Support saved HTML documents | Open |
 
+### Studio methods · 工作室方法
+
+[Game release playbook · 小遊戲發行手冊](https://github.com/murphy-and-friends/.github/blob/main/GAME-RELEASE-PLAYBOOK.md) — a reusable checklist for playtesting, publishing on multiple platforms, crediting collaborators and observing real response.
+
 ### Made with friends
 
 These are collaborative projects, not Murphy-only creations.
